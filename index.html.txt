@@ -1,0 +1,871 @@
+index.html
+
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>RL Vertical | Recuperação de Fachadas e Acesso por Cordas em Porto Alegre</title>
+
+    <meta name="description" content="Especialistas em recuperação de fachadas, pintura predial, impermeabilização e acesso por cordas em Porto Alegre e Região Metropolitana. Conheça a RL Vertical.">
+
+    <meta name="theme-color" content="#1c2022">
+
+    <link rel="icon" href="imagens/logo-rl.jpeg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header class="header">
+    <div class="container navigation">
+
+        <a href="index.html" class="brand">
+            <img src="imagens/logo-rl.jpeg" alt="RL Vertical">
+        </a>
+
+        <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+            ☰
+        </button>
+
+        <nav class="nav-menu">
+            <a href="#inicio">Início</a>
+            <a href="#empresa">Empresa</a>
+            <a href="#solucoes">Soluções</a>
+            <a href="#obras">Obras</a>
+            <a href="trabalhe-conosco.html">Trabalhe Conosco</a>
+            <a href="#contato" class="btn btn-small">Solicitar avaliação</a>
+        </nav>
+
+    </div>
+</header>
+
+<main>
+
+<section id="inicio" class="hero">
+
+    <div class="container hero-content">
+
+        <span class="eyebrow">
+            ESPECIALISTAS EM ACESSO POR CORDAS
+        </span>
+
+        <h1>Grandes desafios.<br>
+            <span>Soluções à altura.</span>
+        </h1>
+
+        <p>
+            Recuperação de fachadas e manutenção predial
+            com qualidade técnica, segurança e menor
+            impacto na rotina do seu condomínio.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a class="btn" href="https://wa.me/5551999636979?text=Olá%2C%20Ricardo!%20Gostaria%20de%20solicitar%20uma%20avaliação."
+               target="_blank" rel="noopener">
+                Solicite uma avaliação →
+            </a>
+
+            <a class="btn btn-outline" href="#obras">
+                Conheça nossas obras
+            </a>
+
+        </div>
+
+        <small>Porto Alegre e Região Metropolitana</small>
+
+    </div>
+
+</section>
+
+<section class="trust-bar">
+    <div class="container trust-grid">
+
+        <div>
+            <strong>16</strong>
+            <span>Profissionais na equipe</span>
+        </div>
+
+        <div>
+            <strong>NR-35</strong>
+            <span>Equipe treinada</span>
+        </div>
+
+        <div>
+            <strong>Até Nível 3</strong>
+            <span>Certificação em acesso por cordas</span>
+        </div>
+
+        <div>
+            <strong>Equipe própria</strong>
+            <span>Capacidade de mobilização</span>
+        </div>
+
+    </div>
+</section>
+
+<section class="section light">
+    <div class="container split">
+
+        <div class="section-copy">
+
+            <span class="eyebrow">ENTENDEMOS O SEU DESAFIO</span>
+
+            <h2>Cuidar do seu patrimônio não precisa ser um transtorno.</h2>
+
+            <p>
+                Infiltrações recorrentes, fissuras,
+                fachadas desgastadas e obras que parecem
+                não terminar.
+            </p>
+
+            <p>
+                Quem administra um condomínio sabe que
+                esses problemas vão além da aparência.
+                Eles afetam a rotina dos moradores e a
+                conservação do patrimônio.
+            </p>
+
+            <p>
+                Você precisa de uma equipe preparada
+                para entender o problema e executar
+                a solução com organização.
+            </p>
+
+            <a href="#solucoes" class="text-link">
+                Conheça nossas soluções →
+            </a>
+
+        </div>
+
+        <img class="feature-image"
+             src="imagens/slide 4 TERRA MATER Antes.png"
+             alt="Fachada antes da revitalização"
+             loading="lazy">
+
+    </div>
+</section>
+
+<section id="solucoes" class="section">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="eyebrow">NOSSAS SOLUÇÕES</span>
+
+            <h2>Da identificação do problema à execução da solução.</h2>
+
+            <p>Recupere, proteja e valorize seu patrimônio.</p>
+
+        </div>
+
+        <div class="services-grid">
+
+            <article class="service-card">
+                <img src="imagens/verso .jpg"
+                     alt="Recuperação de fachada"
+                     loading="lazy">
+
+                <div class="card-content">
+                    <h3>Recuperação de fachadas</h3>
+                    <p>Revitalização de superfícies deterioradas, contribuindo para a conservação do edifício.</p>
+                    <a href="#contato" class="text-link">Solicitar avaliação →</a>
+                </div>
+            </article>
+
+            <article class="service-card">
+                <img src="imagens/SLIDE 3 coluna 2.PNG"
+                     alt="Profissional realizando reparos em altura"
+                     loading="lazy">
+
+                <div class="card-content">
+                    <h3>Tratamento de infiltrações e fissuras</h3>
+                    <p>Identificação e tratamento das causas para reduzir a recorrência dos problemas.</p>
+                    <a href="#contato" class="text-link">Solicitar avaliação →</a>
+                </div>
+            </article>
+
+            <article class="service-card">
+                <img src="imagens/Slide 3 coluna 3 correção .PNG"
+                     alt="Trabalho em fachada por acesso por cordas"
+                     loading="lazy">
+
+                <div class="card-content">
+                    <h3>Pintura predial em altura</h3>
+                    <p>Preparação e pintura de superfícies externas para renovar a aparência e a proteção do imóvel.</p>
+                    <a href="#contato" class="text-link">Solicitar avaliação →</a>
+                </div>
+            </article>
+
+            <article class="service-card">
+                <div class="service-icon" aria-hidden="true">◈</div>
+
+                <div class="card-content">
+                    <h3>Impermeabilização predial</h3>
+                    <p>Soluções para proteger a edificação contra a ação da água e da umidade.</p>
+                    <a href="#contato" class="text-link">Solicitar avaliação →</a>
+                </div>
+            </article>
+
+            <article class="service-card">
+                <img src="imagens/frente(2).PNG"
+                     alt="Equipe realizando manutenção em altura"
+                     loading="lazy">
+
+                <div class="card-content">
+                    <h3>Inspeções e manutenção em altura</h3>
+                    <p>Intervenções em locais de difícil acesso, voltadas à conservação predial.</p>
+                    <a href="#contato" class="text-link">Solicitar avaliação →</a>
+                </div>
+            </article>
+
+            <article class="service-card">
+                <img src="imagens/SLIDE 6 depois_.jpg"
+                     alt="Área comum revitalizada"
+                     loading="lazy">
+
+                <div class="card-content">
+                    <h3>Revitalização de áreas comuns</h3>
+                    <p>Renovação de ambientes internos para melhorar o conforto e a funcionalidade do condomínio.</p>
+                    <a href="#contato" class="text-link">Solicitar avaliação →</a>
+                </div>
+            </article>
+
+        </div>
+
+        <div class="industrial-box">
+            <div>
+                <h3>Também atendemos demandas industriais</h3>
+                <p>Soluções por acesso por cordas para intervenções em locais de difícil acesso no ambiente industrial.</p>
+            </div>
+
+            <a href="#contato" class="btn btn-dark">
+                Saiba mais
+            </a>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="section dark">
+
+    <div class="container split">
+
+        <img class="feature-image"
+             src="imagens/Slide 3 coluna 3 correção .PNG"
+             alt="Especialização em acesso por cordas"
+             loading="lazy">
+
+        <div class="section-copy">
+
+            <span class="eyebrow">NOSSA ESPECIALIDADE</span>
+
+            <h2>Onde o acesso é difícil, nossa técnica faz a diferença.</h2>
+
+            <p>
+                O acesso por cordas permite realizar serviços
+                de recuperação, pintura e manutenção em
+                locais de difícil acesso.
+            </p>
+
+            <p>
+                Quando tecnicamente adequada, essa técnica
+                reduz a necessidade de grandes estruturas
+                auxiliares e favorece uma execução eficiente.
+            </p>
+
+            <ul class="check-list">
+                <li>Mobilidade em locais de difícil acesso</li>
+                <li>Menor interferência na rotina do edifício</li>
+                <li>Profissionais qualificados</li>
+                <li>Capacidade de atuação simultânea</li>
+            </ul>
+
+            <a href="#contato" class="btn">
+                Converse com nossa equipe
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="section light">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="eyebrow">POR QUE ESCOLHER A RL?</span>
+            <h2>Mais estrutura. Mais confiança para sua obra.</h2>
+        </div>
+
+        <div class="benefits-grid">
+
+            <article class="benefit-card">
+                <span class="number">01</span>
+                <h3>Segurança e competência técnica</h3>
+                <p>Equipe certificada, preparada e equipada para trabalhos em altura.</p>
+            </article>
+
+            <article class="benefit-card">
+                <span class="number">02</span>
+                <h3>Agilidade com estrutura</h3>
+                <p>16 profissionais e capacidade de mobilização para conduzir projetos com organização e eficiência.</p>
+            </article>
+
+            <article class="benefit-card">
+                <span class="number">03</span>
+                <h3>Menos transtornos</h3>
+                <p>Planejamento e execução voltados à qualidade da entrega e à redução dos impactos na rotina do condomínio.</p>
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="obras" class="section">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="eyebrow">NOSSO PORTFÓLIO</span>
+            <h2>Resultados reais.<br>Patrimônios transformados.</h2>
+            <p>Conheça algumas das obras realizadas pela RL Vertical.</p>
+        </div>
+
+        <div class="projects-grid">
+
+            <article class="project-card">
+
+                <div class="before-after">
+                    <figure>
+                        <img src="imagens/slide 4 TERRA MATER Antes.png"
+                             alt="Terra Mater antes" loading="lazy">
+                        <figcaption>Antes</figcaption>
+                    </figure>
+
+                    <figure>
+                        <img src="imagens/verso (2).jpg"
+                             alt="Terra Mater depois" loading="lazy">
+                        <figcaption>Depois</figcaption>
+                    </figure>
+                </div>
+
+                <div class="card-content">
+                    <span class="eyebrow">REVITALIZAÇÃO DE FACHADA</span>
+                    <h3>Edifício Terra Mater</h3>
+
+                    <p><strong>O desafio:</strong> desgaste da pintura, infiltrações e manchas.</p>
+
+                    <p><strong>O resultado:</strong> fachada revitalizada, proteção renovada e valorização do patrimônio.</p>
+
+                    <div class="deadline">
+                        <div>
+                            <small>Prazo previsto</small>
+                            <strong>130 dias</strong>
+                        </div>
+                        <div>
+                            <small>Prazo realizado</small>
+                            <strong class="green">90 dias</strong>
+                        </div>
+                    </div>
+
+                    <div class="deadline-bar">
+                        <span style="width:69.23%"></span>
+                    </div>
+
+                    <p class="result-note">40 dias de antecipação</p>
+                </div>
+
+            </article>
+
+            <article class="project-card">
+
+                <div class="before-after">
+
+                    <figure>
+                        <img src="imagens/SLIDE 6 antes Ed.jpg"
+                             alt="Piriápolis antes" loading="lazy">
+                        <figcaption>Antes</figcaption>
+                    </figure>
+
+                    <figure>
+                        <img src="imagens/SLIDE 6 depois_.jpg"
+                             alt="Piriápolis depois" loading="lazy">
+                        <figcaption>Depois</figcaption>
+                    </figure>
+
+                </div>
+
+                <div class="card-content">
+
+                    <span class="eyebrow">REVITALIZAÇÃO INTERNA</span>
+                    <h3>Edifício Piriápolis</h3>
+
+                    <p><strong>O desafio:</strong> desgaste dos ambientes, limitações de acessibilidade e iluminação insuficiente.</p>
+
+                    <p><strong>O resultado:</strong> novos revestimentos, iluminação em LED, rampa de acessibilidade e restauração do forro.</p>
+
+                    <div class="deadline">
+                        <div>
+                            <small>Prazo previsto</small>
+                            <strong>70 dias</strong>
+                        </div>
+                        <div>
+                            <small>Prazo realizado</small>
+                            <strong class="green">30 dias</strong>
+                        </div>
+                    </div>
+
+                    <div class="deadline-bar">
+                        <span style="width:42.86%"></span>
+                    </div>
+
+                    <p class="result-note">40 dias de antecipação</p>
+
+                </div>
+
+            </article>
+
+            <article class="project-card">
+
+                <img class="project-photo"
+                     src="imagens/image(20261128-200625).png"
+                     alt="Antes e depois da fachada do Edifício Concórdia"
+                     loading="lazy">
+
+                <div class="card-content">
+
+                    <span class="eyebrow">RECUPERAÇÃO DE FACHADA</span>
+                    <h3>Edifício Concórdia</h3>
+
+                    <p><strong>O desafio:</strong> deterioração, infiltrações e desgaste da pintura.</p>
+
+                    <p><strong>O resultado:</strong> aparência renovada, maior proteção e valorização do edifício.</p>
+
+                    <div class="deadline">
+                        <div>
+                            <small>Prazo previsto</small>
+                            <strong>130 dias</strong>
+                        </div>
+                        <div>
+                            <small>Prazo realizado</small>
+                            <strong class="green">90 dias</strong>
+                        </div>
+                    </div>
+
+                    <div class="deadline-bar">
+                        <span style="width:69.23%"></span>
+                    </div>
+
+                    <p class="result-note">40 dias de antecipação</p>
+
+                </div>
+
+            </article>
+
+            <article class="project-card">
+
+                <img class="project-photo"
+                     src="imagens/image(20261128-200540).png"
+                     alt="Antes e depois do Edifício do Rafaelle"
+                     loading="lazy">
+
+                <div class="card-content">
+
+                    <span class="eyebrow">REVITALIZAÇÃO DE FACHADA</span>
+                    <h3>Edifício do Rafaelle</h3>
+
+                    <p>Uma transformação visual que demonstra o trabalho de recuperação e valorização do patrimônio.</p>
+
+                    <a class="text-link"
+                       href="https://www.instagram.com/rl_vertical/"
+                       target="_blank" rel="noopener">
+                        Veja mais obras no Instagram →
+                    </a>
+
+                </div>
+
+            </article>
+
+        </div>
+
+        <p class="disclaimer">
+            Os prazos apresentados correspondem a projetos específicos.
+            Cada nova obra possui características e condições próprias.
+        </p>
+
+    </div>
+
+</section>
+
+<section class="section dark">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="eyebrow">DEPOIMENTOS</span>
+            <h2>A confiança de quem já contratou.</h2>
+        </div>
+
+        <div class="testimonial-grid">
+
+            <article class="testimonial">
+                <span class="quote-mark">“</span>
+
+                <blockquote>
+                    Muita competência na execução, rapidez nas obras devido ao número de funcionários diariamente (10 a 12) em nossa obra, dedicação e uma incrível capacidade de negociar todas as situações e resolver os imprevistos.
+                </blockquote>
+
+                <strong>Marcos</strong>
+                <small>Síndico — Edifício Terra Mater</small>
+            </article>
+
+            <article class="testimonial">
+                <span class="quote-mark">“</span>
+
+                <blockquote>
+                    A RL Vertical fez um serviço impecável. Sou sindica e recomendo.
+                </blockquote>
+
+                <strong>Marilane</strong>
+                <small>Síndica</small>
+            </article>
+
+            <article class="testimonial">
+                <span class="quote-mark">“</span>
+
+                <blockquote>
+                    O que mais me impressiona é os equipamentos de segurança que a empresa dispõe para a segurança dos funcionários.
+                </blockquote>
+
+                <strong>Marilane</strong>
+                <small>Depoimento no Instagram</small>
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="empresa" class="section light">
+
+    <div class="container split">
+
+        <img class="feature-image portrait"
+             src="imagens/Slide 10.jpg"
+             alt="Apresentação institucional da RL Vertical"
+             loading="lazy">
+
+        <div class="section-copy">
+
+            <span class="eyebrow">CONHEÇA A RL VERTICAL</span>
+
+            <h2>Por trás de cada obra, uma equipe preparada.</h2>
+
+            <p>
+                A RL Vertical nasceu da experiência em reformas
+                e evoluiu para uma empresa especializada em
+                soluções prediais por acesso por cordas.
+            </p>
+
+            <p>
+                Com equipe própria, qualificação e capacidade
+                de operação, trabalhamos para transformar
+                problemas prediais em soluções.
+            </p>
+
+            <a href="#contato" class="btn">Converse com Ricardo</a>
+
+        </div>
+
+    </div>
+
+    <div class="container team-photo">
+        <img src="imagens/frente.jpg"
+             alt="Equipe RL Vertical reunida"
+             loading="lazy">
+    </div>
+
+</section>
+
+<section class="section">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="eyebrow">COMO FUNCIONA</span>
+
+            <h2>Uma boa solução começa pela compreensão do problema.</h2>
+
+        </div>
+
+        <div class="steps-grid">
+
+            <article>
+                <span class="step">01</span>
+                <h3>Entendimento</h3>
+                <p>Você conta o que seu condomínio precisa.</p>
+            </article>
+
+            <article>
+                <span class="step">02</span>
+                <h3>Avaliação</h3>
+                <p>Entendemos as características da demanda.</p>
+            </article>
+
+            <article>
+                <span class="step">03</span>
+                <h3>Proposta</h3>
+                <p>Apresentamos a solução e as condições de execução.</p>
+            </article>
+
+            <article>
+                <span class="step">04</span>
+                <h3>Execução</h3>
+                <p>Nossa equipe atua conforme o planejamento do projeto.</p>
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="section light">
+
+    <div class="container faq-container">
+
+        <div class="section-heading">
+            <span class="eyebrow">TIRE SUAS DÚVIDAS</span>
+            <h2>Perguntas frequentes</h2>
+        </div>
+
+        <details>
+            <summary>O que é acesso por cordas?</summary>
+            <p>É uma técnica que utiliza cordas e equipamentos específicos para permitir o trabalho de profissionais qualificados em locais de difícil acesso.</p>
+        </details>
+
+        <details>
+            <summary>É possível recuperar uma fachada sem andaimes?</summary>
+            <p>Em muitos casos, sim. A possibilidade depende da avaliação técnica, da edificação e das condições de segurança.</p>
+        </details>
+
+        <details>
+            <summary>Quanto tempo leva uma recuperação de fachada?</summary>
+            <p>O prazo depende das dimensões, do escopo e das condições da obra. A RL possui projetos de recuperação de fachadas concluídos em 90 dias.</p>
+        </details>
+
+        <details>
+            <summary>A RL atende demandas industriais?</summary>
+            <p>Sim. Além das soluções prediais, atendemos demandas industriais relacionadas a serviços em altura.</p>
+        </details>
+
+        <details>
+            <summary>Qual é a região de atendimento?</summary>
+            <p>Porto Alegre e Região Metropolitana.</p>
+        </details>
+
+        <details>
+            <summary>Como solicitar um orçamento?</summary>
+            <p>Entre em contato diretamente com Ricardo pelo WhatsApp ou envie sua solicitação pelo formulário.</p>
+        </details>
+
+    </div>
+
+</section>
+
+<section class="cta-section">
+
+    <div class="container">
+
+        <h2>O próximo projeto pode ser o seu condomínio.</h2>
+
+        <p>Conheça as possibilidades para recuperar, proteger e valorizar seu patrimônio.</p>
+
+        <a class="btn btn-dark"
+           href="https://wa.me/5551999636979"
+           target="_blank" rel="noopener">
+            Solicite uma avaliação pelo WhatsApp
+        </a>
+
+    </div>
+
+</section>
+
+<section id="contato" class="section">
+
+    <div class="container split">
+
+        <div class="section-copy">
+
+            <span class="eyebrow">VAMOS CONVERSAR?</span>
+
+            <h2>Conte o que seu condomínio precisa.</h2>
+
+            <p>
+                Entre em contato diretamente com Ricardo
+                ou envie suas informações para nossa equipe.
+            </p>
+
+            <div class="contact-info">
+                <p><strong>WhatsApp</strong><br>
+                    <a href="https://wa.me/5551999636979">(51) 99963-6979</a>
+                </p>
+
+                <p><strong>E-mail</strong><br>
+                    <a href="mailto:rlverticalpoa@gmail.com">rlverticalpoa@gmail.com</a>
+                </p>
+
+                <p><strong>Instagram</strong><br>
+                    <a href="https://www.instagram.com/rl_vertical/" target="_blank" rel="noopener">@rl_vertical</a>
+                </p>
+
+                <p><strong>Atendimento</strong><br>
+                    Porto Alegre e Região Metropolitana
+                </p>
+            </div>
+
+        </div>
+
+        <div class="form-card">
+
+            <h3>Solicite uma avaliação</h3>
+
+            <div id="lead-tally" hidden></div>
+
+            <form id="lead-fallback">
+
+                <p class="form-notice">
+                    Envie sua solicitação diretamente pelo WhatsApp.
+                </p>
+
+                <label for="nome">Nome completo *</label>
+                <input id="nome" name="nome" required autocomplete="name">
+
+                <label for="condominio">Condomínio ou empresa *</label>
+                <input id="condominio" name="condominio" required>
+
+                <label for="telefone">WhatsApp *</label>
+                <input id="telefone" name="telefone" type="tel" required autocomplete="tel">
+
+                <label for="email">E-mail</label>
+                <input id="email" name="email" type="email" autocomplete="email">
+
+                <label for="cidade">Cidade *</label>
+                <input id="cidade" name="cidade" required>
+
+                <label for="servico">Serviço de interesse</label>
+
+                <select id="servico" name="servico">
+                    <option>Recuperação de fachada</option>
+                    <option>Tratamento de infiltrações</option>
+                    <option>Pintura predial</option>
+                    <option>Impermeabilização</option>
+                    <option>Inspeções e manutenção</option>
+                    <option>Revitalização de áreas comuns</option>
+                    <option>Manutenção industrial</option>
+                    <option>Outros serviços</option>
+                </select>
+
+                <label for="mensagem">Como podemos ajudar?</label>
+                <textarea id="mensagem" name="mensagem" rows="4"></textarea>
+
+                <label class="consent">
+                    <input type="checkbox" required>
+                    <span>Li a <a href="privacidade.html">Política de Privacidade</a> e estou ciente do tratamento dos meus dados para atendimento.</span>
+                </label>
+
+                <button type="submit" class="btn full">
+                    Enviar solicitação pelo WhatsApp
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="career-banner dark">
+
+    <div class="container">
+
+        <h2>Quer fazer parte da nossa equipe?</h2>
+
+        <p>Conheça nosso canal de oportunidades profissionais.</p>
+
+        <a href="trabalhe-conosco.html" class="btn">Trabalhe conosco</a>
+
+    </div>
+
+</section>
+
+</main>
+
+<footer class="footer">
+
+    <div class="container footer-grid">
+
+        <div>
+            <img class="footer-logo" src="imagens/logo-rl.jpeg" alt="RL Vertical">
+            <p>Soluções prediais e acesso por cordas.</p>
+            <p>Porto Alegre e Região Metropolitana.</p>
+        </div>
+
+        <div>
+            <h3>Navegação</h3>
+            <a href="#inicio">Início</a>
+            <a href="#empresa">Empresa</a>
+            <a href="#solucoes">Soluções</a>
+            <a href="#obras">Obras realizadas</a>
+            <a href="trabalhe-conosco.html">Trabalhe conosco</a>
+        </div>
+
+        <div>
+            <h3>Contato</h3>
+            <a href="https://wa.me/5551999636979">(51) 99963-6979</a>
+            <a href="mailto:rlverticalpoa@gmail.com">rlverticalpoa@gmail.com</a>
+            <a href="https://www.instagram.com/rl_vertical/">Instagram</a>
+            <a href="privacidade.html">Política de Privacidade</a>
+        </div>
+
+    </div>
+
+    <div class="container footer-bottom">
+        <span>© <span class="year">2026</span> RL Vertical</span>
+        <span>Desenvolvido por LIGA Marketing</span>
+    </div>
+
+</footer>
+
+<a class="whatsapp-float"
+   href="https://wa.me/5551999636979"
+   target="_blank" rel="noopener"
+   aria-label="Conversar com Ricardo pelo WhatsApp">
+
+    <svg viewBox="0 0 32 32" aria-hidden="true">
+        <path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.8c-2 0-3.8-.5-5.4-1.5l-.5-.3-3.9 1 1-3.8-.3-.5A10.8 10.8 0 1 1 16 26.8zm6-8.1c-.3-.2-1.9-1-2.2-1.1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1-2-.8-3.4-2-4.6-3.9-.3-.5.3-.5.9-1.8.1-.2 0-.4 0-.6l-1-2.3c-.2-.6-.5-.5-.7-.5h-.6c-.3 0-.6.1-.9.4-.9.9-1.3 1.8-1.3 2.9 0 1.9 1.4 3.7 1.6 4 2.4 3.1 4.4 4.4 7.5 5.4 1 .3 2 .3 2.7.1.8-.1 2.5-1 2.8-2 .3-.9.3-1.7.2-1.8-.1-.2-.3-.3-.6-.4z"/>
+    </svg>
+
+</a>
+
+</body>
+</html>

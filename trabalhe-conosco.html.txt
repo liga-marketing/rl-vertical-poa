@@ -1,0 +1,181 @@
+trabalhe-conosco.html
+
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Trabalhe Conosco | RL Vertical</title>
+
+    <meta name="description" content="Faça parte da equipe RL Vertical. Cadastre seu currículo para futuras oportunidades profissionais.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header class="header">
+    <div class="container navigation">
+
+        <a href="index.html" class="brand">
+            <img src="imagens/logo-rl.jpeg" alt="RL Vertical">
+        </a>
+
+        <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+
+        <nav class="nav-menu">
+            <a href="index.html">Início</a>
+            <a href="index.html#empresa">Empresa</a>
+            <a href="index.html#solucoes">Soluções</a>
+            <a href="index.html#obras">Obras</a>
+            <a href="trabalhe-conosco.html">Trabalhe Conosco</a>
+            <a href="index.html#contato" class="btn btn-small">Contato</a>
+        </nav>
+
+    </div>
+</header>
+
+<main>
+
+<section class="page-hero career-hero dark">
+    <div class="container">
+
+        <span class="eyebrow">FAÇA PARTE DA NOSSA EQUIPE</span>
+
+        <h1>Eleve sua carreira com a RL Vertical.</h1>
+
+        <p>
+            Faça parte de uma equipe que valoriza a
+            qualificação profissional, a segurança,
+            o comprometimento e a qualidade em cada entrega.
+        </p>
+
+        <a href="#cadastro" class="btn">Cadastre seu currículo</a>
+
+    </div>
+</section>
+
+<section class="section light">
+
+    <div class="container split">
+
+        <img src="imagens/frente.jpg"
+             alt="Equipe RL Vertical"
+             class="feature-image">
+
+        <div>
+
+            <span class="eyebrow">NOSSA EQUIPE</span>
+
+            <h2>Grandes resultados são construídos por pessoas.</h2>
+
+            <p>
+                Valorizamos profissionais comprometidos
+                com a qualidade, o trabalho em equipe
+                e a segurança.
+            </p>
+
+            <ul class="check-list">
+                <li>Qualificação profissional</li>
+                <li>Segurança no trabalho</li>
+                <li>Organização e comprometimento</li>
+                <li>Trabalho em equipe</li>
+            </ul>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="cadastro" class="section">
+
+    <div class="container narrow">
+
+        <div class="section-heading">
+            <span class="eyebrow">OPORTUNIDADES</span>
+            <h2>Cadastre seu currículo</h2>
+            <p>Envie suas informações para avaliação em futuras oportunidades profissionais.</p>
+        </div>
+
+        <div class="form-card">
+
+            <div id="career-tally" hidden></div>
+
+            <div id="career-fallback">
+
+                <h3>Envie sua candidatura por e-mail</h3>
+
+                <p>
+                    Enquanto nosso formulário online está sendo
+                    configurado, você pode enviar seu currículo
+                    diretamente para:
+                </p>
+
+                <p>
+                    <strong>rlverticalpoa@gmail.com</strong>
+                </p>
+
+                <p>Inclua na sua mensagem:</p>
+
+                <ul class="check-list">
+                    <li>Nome completo</li>
+                    <li>Telefone e e-mail</li>
+                    <li>Cidade onde reside</li>
+                    <li>Área de interesse</li>
+                    <li>Experiência profissional</li>
+                    <li>Certificações, quando possuir</li>
+                </ul>
+
+                <p>
+                    Anexe seu currículo em PDF ou DOCX
+                    no aplicativo de e-mail.
+                </p>
+
+                <a class="btn full"
+                   href="mailto:rlverticalpoa@gmail.com?subject=Candidatura%20-%20RL%20Vertical&amp;body=Nome:%0AWhatsApp:%0ACidade:%0AÁrea%20de%20interesse:%0AExperiência:%0ACertificações:%0A">
+                    Enviar currículo por e-mail
+                </a>
+
+                <p class="disclaimer">
+                    Consulte nossa
+                    <a href="privacidade.html">Política de Privacidade</a>.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+<footer class="footer">
+    <div class="container footer-bottom">
+        <a href="index.html">RL Vertical — Voltar ao início</a>
+        <a href="privacidade.html">Política de Privacidade</a>
+        <span>Desenvolvido por LIGA Marketing</span>
+    </div>
+</footer>
+
+<a class="whatsapp-float"
+   href="https://wa.me/5551999636979"
+   target="_blank" rel="noopener"
+   aria-label="Conversar pelo WhatsApp">
+
+    <svg viewBox="0 0 32 32" aria-hidden="true">
+        <path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.8c-2 0-3.8-.5-5.4-1.5l-.5-.3-3.9 1 1-3.8-.3-.5A10.8 10.8 0 1 1 16 26.8zm6-8.1c-.3-.2-1.9-1-2.2-1.1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1-2-.8-3.4-2-4.6-3.9-.3-.5.3-.5.9-1.8.1-.2 0-.4 0-.6l-1-2.3c-.2-.6-.5-.5-.7-.5h-.6c-.3 0-.6.1-.9.4-.9.9-1.3 1.8-1.3 2.9 0 1.9 1.4 3.7 1.6 4 2.4 3.1 4.4 4.4 7.5 5.4 1 .3 2 .3 2.7.1.8-.1 2.5-1 2.8-2 .3-.9.3-1.7.2-1.8-.1-.2-.3-.3-.6-.4z"/>
+    </svg>
+
+</a>
+
+</body>
+</html>

@@ -1,0 +1,119 @@
+privacidade.html
+
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Política de Privacidade | RL Vertical</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="container navigation">
+        <a href="index.html" class="brand">
+            <img src="imagens/logo-rl.jpeg" alt="RL Vertical">
+        </a>
+        <a href="index.html" class="btn btn-small">Voltar ao site</a>
+    </div>
+</header>
+
+<main class="section">
+
+    <article class="container narrow privacy">
+
+        <span class="eyebrow">RL VERTICAL</span>
+        <h1>Política de Privacidade</h1>
+
+        <p>
+            Este documento apresenta informações sobre
+            o tratamento de dados pessoais realizado
+            nos canais de atendimento e recrutamento
+            da RL Vertical.
+        </p>
+
+        <h2>1. Dados coletados</h2>
+
+        <p>
+            Podemos receber nome, telefone, e-mail,
+            cidade, informações sobre condomínios,
+            necessidades comerciais e informações
+            profissionais fornecidas voluntariamente.
+        </p>
+
+        <h2>2. Finalidade do tratamento</h2>
+
+        <p>
+            Os dados comerciais são utilizados para
+            responder solicitações, avaliar demandas,
+            elaborar propostas e realizar atendimento.
+        </p>
+
+        <p>
+            Os dados profissionais e currículos são
+            utilizados para avaliação de candidaturas
+            e oportunidades profissionais.
+        </p>
+
+        <h2>3. Serviços de terceiros</h2>
+
+        <p>
+            O site pode utilizar serviços externos para
+            hospedagem, formulários, comunicação por
+            WhatsApp e recebimento de e-mails.
+            Esses serviços possuem políticas próprias
+            de privacidade.
+        </p>
+
+        <h2>4. Armazenamento e segurança</h2>
+
+        <p>
+            Os dados devem ser mantidos em ambientes
+            de acesso restrito, pelo período necessário
+            ao atendimento das finalidades informadas
+            e ao cumprimento de obrigações legais.
+        </p>
+
+        <h2>5. Direitos dos titulares</h2>
+
+        <p>
+            Você poderá solicitar informações sobre
+            seus dados, acesso, correção, eliminação
+            quando aplicável e exercer os demais
+            direitos previstos na legislação.
+        </p>
+
+        <h2>6. Contato</h2>
+
+        <p>
+            Para solicitações relacionadas à privacidade
+            e ao tratamento de dados pessoais, utilize:
+        </p>
+
+        <p>
+            <a href="mailto:rlverticalpoa@gmail.com">
+                rlverticalpoa@gmail.com
+            </a>
+        </p>
+
+        <a href="index.html" class="btn">Voltar ao site</a>
+
+    </article>
+
+</main>
+
+<footer class="footer">
+    <div class="container footer-bottom">
+        <span>RL Vertical — Soluções em Altura</span>
+        <span>LIGA Marketing</span>
+    </div>
+</footer>
+
+</body>
+</html>
